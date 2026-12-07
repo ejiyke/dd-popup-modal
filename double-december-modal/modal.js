@@ -1,7 +1,7 @@
 ﻿/* Double December popup modal behaviour */
 (function () {
   // ---- CONFIG -------------------------------------------------------------
-  var DESTINATION_URL = '/double-december'; // TODO: replace with the live Double December page URL
+  var DESTINATION_URL = 'https://giftcard-three-ivory.vercel.app/';
   var SHOW_DELAY_MS   = 800;                // wait before opening
   var STORAGE_KEY     = 'dd-modal-dismissed';
   var REMEMBER        = 'never';           // 'session' | 'day' | 'never' (never = show on every load)

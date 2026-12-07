@@ -50,7 +50,6 @@ ul{list-style:none}
 /* Banners */
 .banner{display:block;margin-top:32px;border-radius:var(--radius);overflow:hidden}
 .banner img{width:100%}
-.banner-sm{display:none}
 
 /* Sections */
 .section{padding:64px 0}
@@ -142,6 +141,5 @@ a.link:hover,.explore-card:hover .link{text-decoration:underline}
   .explore-grid,.cols-3,.cols-4,.cols-5,.quick-grid{grid-template-columns:1fr}
   .section{padding:44px 0}
   .section-head{flex-direction:column;align-items:flex-start}
-  .banner-sm{display:block}
   .footer-grid{grid-template-columns:1fr}
 }
