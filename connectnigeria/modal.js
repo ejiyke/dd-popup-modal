@@ -13,6 +13,7 @@
   var cta = modal.querySelector('[data-dd-cta]');
   var lastFocus = null;
   cta.setAttribute('href', DESTINATION_URL);
+  document.querySelectorAll('[data-dd-link]').forEach(function (a) { a.setAttribute('href', DESTINATION_URL); });
 
   function store() { return REMEMBER === 'day' ? localStorage : sessionStorage; }
   function dismissed() {
