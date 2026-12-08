@@ -58,6 +58,13 @@
   });
   cta.addEventListener('click', remember);
 
+  // The whole card routes to the offer page (close button and backdrop still close the modal)
+  dialog.addEventListener('click', function (e) {
+    if (e.target.closest('[data-dd-close]') || e.target.closest('[data-dd-cta]')) return;
+    remember();
+    window.location.href = DESTINATION_URL;
+  });
+
   // Public hook, e.g. DoubleDecemberModal.open() from a button
   window.DoubleDecemberModal = { open: open, close: close };
 

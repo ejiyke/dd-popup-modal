@@ -43,7 +43,7 @@
   border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:grid;place-items:center;transition:.2s;
 }
 .dd-close:hover{background:rgba(255,255,255,.28)}
-.dd-close:focus-visible,.dd-btn:focus-visible,.dd-later:focus-visible{outline:3px solid var(--dd-gold);outline-offset:3px}
+.dd-close:focus-visible,.dd-btn:focus-visible{outline:3px solid var(--dd-gold);outline-offset:3px}
 
 .dd-body{position:relative;z-index:2;padding:44px 44% 30px 40px;min-height:420px}
 .dd-santa{position:absolute;z-index:1;right:-6px;bottom:0;width:46%;max-width:360px;height:auto;pointer-events:none;filter:drop-shadow(0 10px 18px rgba(0,0,0,.35));animation:dd-pop .6s .25s cubic-bezier(.2,.9,.3,1.2) both}
@@ -76,8 +76,6 @@
 .dd-btn:hover{background:var(--dd-btn-hover);transform:translateY(2px);box-shadow:0 4px 0 #1a7a2b,0 8px 18px rgba(0,0,0,.3)}
 .dd-btn:active{transform:translateY(6px);box-shadow:0 0 0 #1a7a2b}
 
-.dd-later{margin-top:14px;padding:0;background:none;border:0;color:#bcd6c5;font:500 15px 'Archivo',sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.dd-later:hover{color:#fff}
 
 .dd-foot{
   position:relative;z-index:2;background:var(--dd-red);padding:12px 20px;font-size:13.5px;font-weight:600;
@@ -104,3 +102,12 @@
 .dd-banner-img:focus-visible{outline:3px solid #78E200;outline-offset:3px}
 .dd-banner-img img{display:block;width:100%;height:auto}
 @media(max-width:800px){.dd-banner-wrap{padding-top:32px}.dd-banner-img{border-radius:14px}}
+
+/* Title is an image (Double December logo lettering) */
+.dd-title{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:inherit;filter:none;line-height:1;margin:16px 0 12px;text-transform:none}
+.dd-title img{display:block;width:min(100%,330px);height:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.3))}
+@media(max-width:700px){.dd-title img{width:min(78%,280px);margin:0 auto}}
+
+/* Whole card is clickable */
+.dd-dialog{cursor:pointer}
+.dd-close{cursor:pointer}
